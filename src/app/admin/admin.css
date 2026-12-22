@@ -1,0 +1,52 @@
+@reference "../globals.css";
+
+@layer components {
+  .cms {
+    @apply text-sm;
+  }
+  .cms h1 {
+    @apply text-2xl font-semibold tracking-tight sm:text-3xl;
+  }
+  .cms h2 {
+    @apply text-base font-semibold tracking-tight;
+  }
+  .cms fieldset {
+    @apply min-w-0 space-y-4;
+  }
+  .cms .panel {
+    @apply min-w-0 space-y-5 rounded-xl border border-border bg-surface p-5 sm:p-6;
+  }
+  .cms .fields {
+    @apply grid min-w-0 gap-4 sm:grid-cols-2;
+  }
+  .cms .field {
+    @apply grid min-w-0 content-start gap-2 text-sm font-medium;
+  }
+  .cms .control {
+    @apply min-h-10 w-full min-w-0 scroll-mb-36 rounded-md border border-border bg-canvas px-3 py-2 font-normal text-foreground placeholder:text-muted focus:border-primary;
+  }
+  .cms textarea {
+    @apply resize-y leading-relaxed;
+  }
+  .cms .eyebrow {
+    @apply font-mono text-xs font-medium tracking-widest text-muted uppercase tabular-nums;
+  }
+  .cms .btn {
+    @apply inline-flex min-h-10 shrink-0 items-center justify-center gap-2 rounded-md border border-border bg-surface px-3 text-sm font-medium text-foreground hover:border-primary hover:text-accent-text;
+  }
+  .cms .btn[aria-pressed=true], .cms .btn[aria-current=page] {
+    @apply border-primary bg-canvas text-accent-text;
+  }
+  .cms .primary {
+    @apply border-primary bg-primary text-[#09090B] hover:bg-primary-hover hover:text-white dark:hover:text-[#09090B];
+  }
+  .cms :disabled {
+    @apply cursor-not-allowed opacity-60;
+  }
+  .cms .notice {
+    @apply break-words border-l-2 border-primary pl-3 text-sm;
+  }
+  .cms .tabs {
+    @apply flex flex-wrap items-center gap-2;
+  }
+}

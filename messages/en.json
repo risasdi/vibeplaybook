@@ -1,0 +1,11 @@
+{
+  "Navigation": {
+    "label": "Main navigation",
+    "language": "Language",
+    "theme": "Switch between light and dark mode"
+  },
+  "Home": {
+    "title": "Website playbook",
+    "description": "This workspace is under construction."
+  }
+}

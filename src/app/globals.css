@@ -1,0 +1,52 @@
+@import "tailwindcss" source("../");
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+:root,
+.dark {
+  --canvas: #09090B;
+  --surface: #111114;
+  --border: #27272A;
+  --text: #FAFAFA;
+  --muted: #A1A1AA;
+  --primary: #06B6D4;
+  --primary-hover: #22D3EE;
+  --accent-text: var(--primary);
+}
+
+.light {
+  --canvas: #FAFAFA;
+  --surface: #FFFFFF;
+  --border: #E4E4E7;
+  --text: #09090B;
+  --muted: #52525B;
+  --primary: #0891B2;
+  --primary-hover: #0E7490;
+  --accent-text: var(--primary-hover);
+}
+
+@theme inline {
+  --color-canvas: var(--canvas);
+  --color-surface: var(--surface);
+  --color-border: var(--border);
+  --color-foreground: var(--text);
+  --color-muted: var(--muted);
+  --color-primary: var(--primary);
+  --color-primary-hover: var(--primary-hover);
+  --color-accent-text: var(--accent-text);
+}
+
+@layer base {
+  body {
+    @apply min-h-dvh bg-canvas font-sans text-foreground antialiased;
+  }
+
+  button {
+    cursor: pointer;
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--primary);
+    outline-offset: 3px;
+  }
+}
